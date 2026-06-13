@@ -1,0 +1,14 @@
+{
+  "name": "brotel-ms-household-expense",
+  "version": "1.0.0",
+  "description": "Household expense management system with admin and user panels.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

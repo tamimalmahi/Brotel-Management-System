@@ -1,0 +1,143 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": {
+      "salt": "e657b122fce18f40a6eaf038d29ff346",
+      "hash": "c78b24061dde677e758ccf5fce10ebb153fae44105de69625ed1d7f2e6d0b66a"
+    }
+  },
+  "users": [
+    {
+      "id": "usr-mqcojjlk-c6487c4a",
+      "name": "Rahim Uddin",
+      "phone": "01700000001",
+      "image": "",
+      "username": "rahim",
+      "password": {
+        "salt": "f893d6e64eaea08d08ae09cb84c8efa9",
+        "hash": "57344e5336263ceacb85a2303d003e3d454bbac986c130acf6c614e97de7c914"
+      }
+    },
+    {
+      "id": "usr-mqcojjmt-799765de",
+      "name": "Karim Hasan",
+      "phone": "01700000002",
+      "image": "",
+      "username": "karim",
+      "password": {
+        "salt": "b863b195e7f4b33123c68766de6cce56",
+        "hash": "44ef7119f96e060f8c95b66337dfc3b647b0aeb8b827cf34bf51b5864d06801c"
+      }
+    },
+    {
+      "id": "usr-mqcojjo0-54f7bb42",
+      "name": "Nadia Akter",
+      "phone": "01700000003",
+      "image": "",
+      "username": "nadia",
+      "password": {
+        "salt": "5b552efd3ff9e55ef880c730861e77c0",
+        "hash": "36dadd38da1856d0783e17ef8c09d5247746a34864e70f2d800b9a3cadc9bc26"
+      }
+    },
+    {
+      "id": "usr-mqcojjpc-e7f937e3",
+      "name": "Sadia Islam",
+      "phone": "",
+      "image": "",
+      "username": "sadia",
+      "password": {
+        "salt": "d5cc34327b32480333fecb578d5f3ba2",
+        "hash": "0532be21adafc68919c345737e8bc9212b46d623ed1e8af30f3025f00924e3ec"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-mqcojjrh-a143fe34",
+      "category": "House Rent",
+      "description": "Monthly rent",
+      "amount": 48000,
+      "date": "2026-06-01",
+      "month": "2026-06",
+      "splitMode": "equal",
+      "shares": [
+        {
+          "userId": "usr-mqcojjlk-c6487c4a",
+          "amount": 12000
+        },
+        {
+          "userId": "usr-mqcojjmt-799765de",
+          "amount": 12000
+        },
+        {
+          "userId": "usr-mqcojjo0-54f7bb42",
+          "amount": 12000
+        },
+        {
+          "userId": "usr-mqcojjpc-e7f937e3",
+          "amount": 12000
+        }
+      ]
+    },
+    {
+      "id": "exp-mqcojjrh-f0796acd",
+      "category": "WiFi Bill",
+      "description": "Broadband",
+      "amount": 1200,
+      "date": "2026-06-05",
+      "month": "2026-06",
+      "splitMode": "equal",
+      "shares": [
+        {
+          "userId": "usr-mqcojjlk-c6487c4a",
+          "amount": 300
+        },
+        {
+          "userId": "usr-mqcojjmt-799765de",
+          "amount": 300
+        },
+        {
+          "userId": "usr-mqcojjo0-54f7bb42",
+          "amount": 300
+        },
+        {
+          "userId": "usr-mqcojjpc-e7f937e3",
+          "amount": 300
+        }
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-mqcokej9-a51c57df",
+      "userId": "usr-mqcojjlk-c6487c4a",
+      "amount": 1000,
+      "date": "2026-06-13",
+      "method": "Hand Cash",
+      "transactionId": "",
+      "receiver": "tamim",
+      "note": "",
+      "requestId": null
+    }
+  ],
+  "requests": [],
+  "settings": {
+    "dueDate": "2026-06-25",
+    "reminderDays": 3
+  },
+  "auditLogs": [
+    {
+      "id": "log-mqcokej9-458746c5",
+      "at": "2026-06-13T18:20:07.701Z",
+      "actor": "Admin",
+      "action": "Recorded 1000 BDT payment"
+    },
+    {
+      "id": "log-mqcojjrh-3a1e46d3",
+      "at": "2026-06-13T18:19:27.821Z",
+      "actor": "System",
+      "action": "Application data initialized"
+    }
+  ]
+}
